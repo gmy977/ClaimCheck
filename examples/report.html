@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimCheck | claims.json</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#16322f;font:16px/1.5 "Segoe UI",system-ui,sans-serif;
+     font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main{max-width:1120px;margin:auto;padding:30px 36px 56px}
+header,nav,.title,.legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,.title{justify-content:space-between}
+header{border-bottom:1px solid #c8d9d8;padding-bottom:18px}
+header strong{font-size:20px}
+header strong:before{content:"\2713";display:inline-block;color:white;background:#007761;
+  text-align:center;border-radius:5px;width:30px;height:30px;margin-right:10px}
+small,footer,.meta,header span{font-size:14px;color:#506765}
+.title{margin:28px 0 14px}
+h1{font:normal 38px/1.15 Georgia,serif;margin:0}
+select{font:inherit;font-size:14px;color:inherit;border:1px solid #a4b8b5;
+  background:white;padding:7px 12px;border-radius:5px}
+.supported{--ink:#006853;--fill:#daf3ea}
+.contradicted{--ink:#aa2245;--fill:#ffe3e9}
+.pending{--ink:#804e00;--fill:#ffefcb}
+.legend{gap:8px 24px;font-size:15px}
+.legend span:before{content:"";display:inline-block;background:var(--ink);width:10px;
+  height:10px;border-radius:2px;margin-right:7px}
+nav{gap:4px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(65px,100%),1fr));margin:19px 0 32px}
+nav a{padding:8px 4px;text-decoration:none;font-size:13px;font-weight:600;text-align:center;
+  border-bottom:4px solid var(--ink);background:var(--fill);color:var(--ink)}
+nav a:hover{background:var(--ink);color:white}
+.grid{display:grid;grid-template-columns:minmax(0,2.25fr) 1fr 1fr minmax(148px,1fr);
+  gap:18px;padding:18px 12px;align-items:center}
+.head{background:#edf4f3;font-size:13px;font-weight:600;padding-block:10px}
+article{border-bottom:1px solid #cfdddb;scroll-margin-top:16px;break-inside:avoid}
+article:target{background:#f1f8fa;box-shadow:inset 3px 0 #236791}
+.id{color:#506765;font-size:13px;margin-right:9px}
+.meta{margin-top:4px}
+.tag{font-size:14px;font-weight:600;padding:4px 9px;color:var(--ink);
+  background:var(--fill);border-radius:4px;justify-self:start}
+.actual{color:var(--ink);font-weight:700}
+.num{font-size:17px}
+.num small{display:none}
+details{margin:-5px 12px 17px;font-size:14px}
+summary{cursor:pointer;color:#36595a}
+summary:hover{text-decoration:underline}
+ul{padding:10px 16px;list-style:none;background:#f2f6f7;border-radius:4px}
+li{margin:6px 0}
+footer{margin-top:22px}
+:focus-visible{outline:3px solid #236791;outline-offset:3px}
+@media(max-width:740px){
+ main{padding:20px 16px}h1{font-size:30px}.head{display:none}
+ header{gap:6px}nav{margin-bottom:18px}
+ article .grid{grid-template-columns:1fr 1fr;gap:10px;padding:16px 6px}
+ .subject{grid-column:1/-1}.num small{display:block;font-size:12px;font-weight:400}
+ .tag{grid-column:1/-1}details{margin:0 6px 16px}
+}
+@media print{select,nav{display:none}main{padding:0}article[hidden]{display:block}}
+</style></head>
+<body><main>
+<header><strong>ClaimCheck</strong><span>claims.json &nbsp; / &nbsp; results.csv</span></header>
+<div class="title"><h1>Numerical evidence review</h1>
+<select aria-label="Filter by outcome" hidden>
+<option value="">All claims (8)</option>
+<option value="review">Needs review (5)</option>
+<option value="contradicted">Contradicted (2)</option>
+<option value="pending">Unresolved (3)</option>
+<option value="supported">Supported (3)</option></select></div>
+<div class="legend"><span class="supported">3 supported</span>
+<span class="contradicted">2 contradicted</span>
+<span class="pending">3 unresolved</span></div>
+<nav aria-label="Claim index"><a class="supported" href="#item-1" title="C01: Supported">C01</a><a class="contradicted" href="#item-2" title="C02: Contradicted">C02</a><a class="supported" href="#item-3" title="C03: Supported">C03</a><a class="supported" href="#item-4" title="C04: Supported">C04</a><a class="contradicted" href="#item-5" title="C05: Contradicted">C05</a><a class="pending" href="#item-6" title="C06: Missing">C06</a><a class="pending" href="#item-7" title="C07: Ambiguous">C07</a><a class="pending" href="#item-8" title="C08: Unit mismatch">C08</a></nav>
+<div class="grid head"><span>Claim &amp; scope</span><span>Claimed</span><span>Observed</span><span>Outcome</span></div>
+
+<article class="supported" id="item-1">
+ <div class="grid">
+  <div class="subject"><span class="id">C01</span><b>accuracy</b>
+   &middot; value<div class="meta">Candidate | split=test</div></div>
+  <div class="num"><small>Claimed</small>= 84 %</div>
+  <div class="num actual"><small>Observed</small>84 %</div>
+  <div class="tag">Supported</div>
+ </div>
+ <details><summary>Matches the claim. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 3</b> &nbsp; group: Candidate &middot; metric: accuracy &middot; value: 0.84 &middot; unit: ratio &middot; split: test</li></ul></details>
+</article>
+<article class="contradicted" id="item-2">
+ <div class="grid">
+  <div class="subject"><span class="id">C02</span><b>accuracy</b>
+   &middot; relative<div class="meta">Candidate vs Baseline | split=test</div></div>
+  <div class="num"><small>Claimed</small>= 4 %</div>
+  <div class="num actual"><small>Observed</small>5 %</div>
+  <div class="tag">Contradicted</div>
+ </div>
+ <details><summary>Outside the claimed constraint. The pp change is 4 pp. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 3</b> &nbsp; group: Candidate &middot; metric: accuracy &middot; value: 0.84 &middot; unit: ratio &middot; split: test</li><li><b>Baseline / CSV 2</b> &nbsp; group: Baseline &middot; metric: accuracy &middot; value: 80 &middot; unit: % &middot; split: test</li></ul></details>
+</article>
+<article class="supported" id="item-3">
+ <div class="grid">
+  <div class="subject"><span class="id">C03</span><b>accuracy</b>
+   &middot; pp<div class="meta">Candidate vs Baseline | split=test</div></div>
+  <div class="num"><small>Claimed</small>= 4 pp</div>
+  <div class="num actual"><small>Observed</small>4 pp</div>
+  <div class="tag">Supported</div>
+ </div>
+ <details><summary>Matches the claim. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 3</b> &nbsp; group: Candidate &middot; metric: accuracy &middot; value: 0.84 &middot; unit: ratio &middot; split: test</li><li><b>Baseline / CSV 2</b> &nbsp; group: Baseline &middot; metric: accuracy &middot; value: 80 &middot; unit: % &middot; split: test</li></ul></details>
+</article>
+<article class="supported" id="item-4">
+ <div class="grid">
+  <div class="subject"><span class="id">C04</span><b>latency</b>
+   &middot; relative<div class="meta">Candidate vs Baseline | split=test</div></div>
+  <div class="num"><small>Claimed</small>= -25 %</div>
+  <div class="num actual"><small>Observed</small>-25 %</div>
+  <div class="tag">Supported</div>
+ </div>
+ <details><summary>Matches the claim. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 5</b> &nbsp; group: Candidate &middot; metric: latency &middot; value: 0.15 &middot; unit: s &middot; split: test</li><li><b>Baseline / CSV 4</b> &nbsp; group: Baseline &middot; metric: latency &middot; value: 200 &middot; unit: ms &middot; split: test</li></ul></details>
+</article>
+<article class="contradicted" id="item-5">
+ <div class="grid">
+  <div class="subject"><span class="id">C05</span><b>latency</b>
+   &middot; value<div class="meta">Candidate | split=test</div></div>
+  <div class="num"><small>Claimed</small>&lt;= 140 ms</div>
+  <div class="num actual"><small>Observed</small>150 ms</div>
+  <div class="tag">Contradicted</div>
+ </div>
+ <details><summary>Outside the claimed constraint. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 5</b> &nbsp; group: Candidate &middot; metric: latency &middot; value: 0.15 &middot; unit: s &middot; split: test</li></ul></details>
+</article>
+<article class="pending" id="item-6">
+ <div class="grid">
+  <div class="subject"><span class="id">C06</span><b>energy</b>
+   &middot; delta<div class="meta">Candidate vs Baseline | split=test</div></div>
+  <div class="num"><small>Claimed</small>= -2 J</div>
+  <div class="num actual"><small>Observed</small>N/A</div>
+  <div class="tag">Missing</div>
+ </div>
+ <details><summary>No matching row for baseline Baseline. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 8</b> &nbsp; group: Candidate &middot; metric: energy &middot; value: 12 &middot; unit: J &middot; split: test</li><li>Baseline: no match</li></ul></details>
+</article>
+<article class="pending" id="item-7">
+ <div class="grid">
+  <div class="subject"><span class="id">C07</span><b>accuracy</b>
+   &middot; value<div class="meta">Candidate</div></div>
+  <div class="num"><small>Claimed</small>= 93 %</div>
+  <div class="num actual"><small>Observed</small>N/A</div>
+  <div class="tag">Ambiguous</div>
+ </div>
+ <details><summary>2 rows for Candidate; narrow the conditions. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 3</b> &nbsp; group: Candidate &middot; metric: accuracy &middot; value: 0.84 &middot; unit: ratio &middot; split: test</li><li><b>Group / CSV 7</b> &nbsp; group: Candidate &middot; metric: accuracy &middot; value: 0.93 &middot; unit: ratio &middot; split: validation</li></ul></details>
+</article>
+<article class="pending" id="item-8">
+ <div class="grid">
+  <div class="subject"><span class="id">C08</span><b>latency</b>
+   &middot; value<div class="meta">Candidate | split=test</div></div>
+  <div class="num"><small>Claimed</small>= 150 MB</div>
+  <div class="num actual"><small>Observed</small>N/A</div>
+  <div class="tag">Unit mismatch</div>
+ </div>
+ <details><summary>Cannot convert s to MB. &middot; Evidence</summary>
+ <ul><li><b>Group / CSV 5</b> &nbsp; group: Candidate &middot; metric: latency &middot; value: 0.15 &middot; unit: s &middot; split: test</li></ul></details>
+</article>
+<footer>pp = percentage points. A leading ~ indicates a rounded display value.
+Results describe numerical agreement with the supplied rows only.</footer>
+</main>
+<script>
+const filter = document.querySelector('select');
+filter.hidden = false;
+function applyFilter() {
+  const mode = filter.value;
+  document.querySelectorAll('article,nav a').forEach(el => {
+    el.hidden = mode === 'review' ? el.classList.contains('supported') :
+                mode !== '' && !el.classList.contains(mode);
+  });
+}
+filter.addEventListener('change', applyFilter);
+applyFilter();
+</script></body></html>

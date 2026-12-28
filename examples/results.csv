@@ -1,0 +1,8 @@
+group,metric,value,unit,split
+Baseline,accuracy,80,%,test
+Candidate,accuracy,0.84,ratio,test
+Baseline,latency,200,ms,test
+Candidate,latency,0.15,s,test
+Baseline,accuracy,90,%,validation
+Candidate,accuracy,0.93,ratio,validation
+Candidate,energy,12,J,test

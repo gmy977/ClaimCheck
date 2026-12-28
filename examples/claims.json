@@ -1,0 +1,10 @@
+[
+  {"id":"C01","metric":"accuracy","group":"Candidate","where":{"split":"test"},"value":84,"unit":"%"},
+  {"id":"C02","metric":"accuracy","group":"Candidate","baseline":"Baseline","where":{"split":"test"},"kind":"relative","value":4,"unit":"%"},
+  {"id":"C03","metric":"accuracy","group":"Candidate","baseline":"Baseline","where":{"split":"test"},"kind":"pp","value":4,"unit":"pp"},
+  {"id":"C04","metric":"latency","group":"Candidate","baseline":"Baseline","where":{"split":"test"},"kind":"relative","value":-25,"unit":"%"},
+  {"id":"C05","metric":"latency","group":"Candidate","where":{"split":"test"},"op":"<=","value":140,"unit":"ms"},
+  {"id":"C06","metric":"energy","group":"Candidate","baseline":"Baseline","where":{"split":"test"},"kind":"delta","value":-2,"unit":"J"},
+  {"id":"C07","metric":"accuracy","group":"Candidate","value":93,"unit":"%"},
+  {"id":"C08","metric":"latency","group":"Candidate","where":{"split":"test"},"value":150,"unit":"MB"}
+]

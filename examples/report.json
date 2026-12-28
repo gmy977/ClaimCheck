@@ -1,0 +1,319 @@
+{
+  "csv": "results.csv",
+  "claims": "claims.json",
+  "summary": {
+    "supported": 3,
+    "contradicted": 2,
+    "missing": 1,
+    "ambiguous": 1,
+    "unit_mismatch": 1,
+    "undefined": 0
+  },
+  "results": [
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "=",
+        "kind": "value",
+        "tolerance": "0",
+        "id": "C01",
+        "metric": "accuracy",
+        "group": "Candidate",
+        "value": "84",
+        "unit": "%"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 3,
+            "row": {
+              "group": "Candidate",
+              "metric": "accuracy",
+              "value": "0.84",
+              "unit": "ratio",
+              "split": "test"
+            }
+          }
+        ]
+      },
+      "observed": "84",
+      "status": "supported",
+      "reason": "Matches the claim."
+    },
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "=",
+        "kind": "relative",
+        "tolerance": "0",
+        "id": "C02",
+        "metric": "accuracy",
+        "group": "Candidate",
+        "baseline": "Baseline",
+        "value": "4",
+        "unit": "%"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 3,
+            "row": {
+              "group": "Candidate",
+              "metric": "accuracy",
+              "value": "0.84",
+              "unit": "ratio",
+              "split": "test"
+            }
+          }
+        ],
+        "baseline": [
+          {
+            "line": 2,
+            "row": {
+              "group": "Baseline",
+              "metric": "accuracy",
+              "value": "80",
+              "unit": "%",
+              "split": "test"
+            }
+          }
+        ]
+      },
+      "observed": "5",
+      "status": "contradicted",
+      "reason": "Outside the claimed constraint. The pp change is 4 pp."
+    },
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "=",
+        "kind": "pp",
+        "tolerance": "0",
+        "id": "C03",
+        "metric": "accuracy",
+        "group": "Candidate",
+        "baseline": "Baseline",
+        "value": "4",
+        "unit": "pp"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 3,
+            "row": {
+              "group": "Candidate",
+              "metric": "accuracy",
+              "value": "0.84",
+              "unit": "ratio",
+              "split": "test"
+            }
+          }
+        ],
+        "baseline": [
+          {
+            "line": 2,
+            "row": {
+              "group": "Baseline",
+              "metric": "accuracy",
+              "value": "80",
+              "unit": "%",
+              "split": "test"
+            }
+          }
+        ]
+      },
+      "observed": "4",
+      "status": "supported",
+      "reason": "Matches the claim."
+    },
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "=",
+        "kind": "relative",
+        "tolerance": "0",
+        "id": "C04",
+        "metric": "latency",
+        "group": "Candidate",
+        "baseline": "Baseline",
+        "value": "-25",
+        "unit": "%"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 5,
+            "row": {
+              "group": "Candidate",
+              "metric": "latency",
+              "value": "0.15",
+              "unit": "s",
+              "split": "test"
+            }
+          }
+        ],
+        "baseline": [
+          {
+            "line": 4,
+            "row": {
+              "group": "Baseline",
+              "metric": "latency",
+              "value": "200",
+              "unit": "ms",
+              "split": "test"
+            }
+          }
+        ]
+      },
+      "observed": "-25",
+      "status": "supported",
+      "reason": "Matches the claim."
+    },
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "<=",
+        "kind": "value",
+        "tolerance": "0",
+        "id": "C05",
+        "metric": "latency",
+        "group": "Candidate",
+        "value": "140",
+        "unit": "ms"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 5,
+            "row": {
+              "group": "Candidate",
+              "metric": "latency",
+              "value": "0.15",
+              "unit": "s",
+              "split": "test"
+            }
+          }
+        ]
+      },
+      "observed": "150",
+      "status": "contradicted",
+      "reason": "Outside the claimed constraint."
+    },
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "=",
+        "kind": "delta",
+        "tolerance": "0",
+        "id": "C06",
+        "metric": "energy",
+        "group": "Candidate",
+        "baseline": "Baseline",
+        "value": "-2",
+        "unit": "J"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 8,
+            "row": {
+              "group": "Candidate",
+              "metric": "energy",
+              "value": "12",
+              "unit": "J",
+              "split": "test"
+            }
+          }
+        ],
+        "baseline": []
+      },
+      "observed": null,
+      "status": "missing",
+      "reason": "No matching row for baseline Baseline."
+    },
+    {
+      "claim": {
+        "where": {},
+        "op": "=",
+        "kind": "value",
+        "tolerance": "0",
+        "id": "C07",
+        "metric": "accuracy",
+        "group": "Candidate",
+        "value": "93",
+        "unit": "%"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 3,
+            "row": {
+              "group": "Candidate",
+              "metric": "accuracy",
+              "value": "0.84",
+              "unit": "ratio",
+              "split": "test"
+            }
+          },
+          {
+            "line": 7,
+            "row": {
+              "group": "Candidate",
+              "metric": "accuracy",
+              "value": "0.93",
+              "unit": "ratio",
+              "split": "validation"
+            }
+          }
+        ]
+      },
+      "observed": null,
+      "status": "ambiguous",
+      "reason": "2 rows for Candidate; narrow the conditions."
+    },
+    {
+      "claim": {
+        "where": {
+          "split": "test"
+        },
+        "op": "=",
+        "kind": "value",
+        "tolerance": "0",
+        "id": "C08",
+        "metric": "latency",
+        "group": "Candidate",
+        "value": "150",
+        "unit": "MB"
+      },
+      "evidence": {
+        "group": [
+          {
+            "line": 5,
+            "row": {
+              "group": "Candidate",
+              "metric": "latency",
+              "value": "0.15",
+              "unit": "s",
+              "split": "test"
+            }
+          }
+        ]
+      },
+      "observed": null,
+      "status": "unit_mismatch",
+      "reason": "Cannot convert s to MB."
+    }
+  ]
+}
