@@ -4,7 +4,7 @@
 
 **准确率从 80% 升至 84%，增加了 4 个百分点，相对增幅为 5%。** ClaimCheck 根据实验 CSV 逐条复算 JSON 中的数值声明。工具只使用 Python 标准库，支持离线运行。每条结果都能追溯到匹配的 CSV 行。
 
-[English](#english) · [中文说明](#中文说明) · [中文练习](EXERCISE.zh-CN.md) · [HTML report](examples/report.html) · [JSON report](examples/report.json)
+[English](#english) · [中文说明](#中文说明) · [HTML report](examples/report.html) · [JSON report](examples/report.json)
 
 ![ClaimCheck preview](preview.png)
 
@@ -133,4 +133,4 @@ Only a valid, comparable measurement can contradict a claim. A missing baseline 
 
 全部通过时程序返回 `0`。出现矛盾或待核实项时程序返回 `1`。参数、输入格式或文件读写出错时程序返回 `2`。
 
-工具只检查声明与所给数据的数值关系，不读取论文自然语言，不自动汇总重复实验，不判断声明之间的逻辑冲突，也不证明数据真实性、统计显著性或因果关系。使用者可以通过[中文练习](EXERCISE.zh-CN.md)学习如何区分矛盾与缺证。
+工具只检查声明与所给数据的数值关系，不读取论文自然语言，不自动汇总重复实验，不判断声明之间的逻辑冲突，也不证明数据真实性、统计显著性或因果关系。
